@@ -45,12 +45,12 @@
 有一个	uyige
 有没有	umu
 有没有	umeiu
-又有	uu
-又又又	uuu
-又双叒叕	uuuu
+又有	ybyb
+又又又	ybybyb
+又双叒叕	ybybybyb
 
 
-go	go
+go	gg
 Golang	golang
 Hugo	hugo
 goto	goto
