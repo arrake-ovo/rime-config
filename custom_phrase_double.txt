@@ -64,3 +64,4 @@ gone	gone
 Go程	gocheng
 code	code
 SOHO	soho
+了	l	99
