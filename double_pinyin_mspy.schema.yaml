@@ -171,11 +171,11 @@ translator:
     - xform/([dtnlgkhvuirzcs])o/$1uo/
 
     - xform/([aoe])(\w)/0$2/
+    - xform/(\w)n/$1an/   # n→an 须在 d→eng 之前，否则 eng 会被误改写为 eang
     - xform/(\w)d/$1eng/
     - xform/(\w)q/$1iu/
     - xform/([gkhvuirzcs])w/$1ua/
     - xform/(\w)w/$1ia/
-    - xform/(\w)n/$1an/
     - xform/([bpmnljqxy])k/$1in/
     - xform/([dtnlgkhjqxyvuirzcs])p/$1uan/
 
